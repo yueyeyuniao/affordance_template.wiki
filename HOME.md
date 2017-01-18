@@ -6,15 +6,22 @@ For downloading the packages, you can use rosinstall, ex. in my computer, I want
 Error Fix:
 
 1, moveit 
+
 sudo apt-get install ros-indigo-moveit
 2, trac-ik 
+
 sudo apt-get install ros-indigo-trac-ik
 
 Useful Tools: 
 
 1, sublime 
+
 sudo add-apt-repository ppa:webupd8team/sublime-text-2
+
 sudo apt-get update
+
 sudo apt-get install sublime-text
+
 2, qtcreator
+
 sudo apt-get install qtcreator
