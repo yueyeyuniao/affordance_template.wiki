@@ -8,6 +8,7 @@ Error Fix:
 1, moveit 
 
 sudo apt-get install ros-indigo-moveit
+
 2, trac-ik 
 
 sudo apt-get install ros-indigo-trac-ik
